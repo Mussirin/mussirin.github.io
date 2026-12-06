@@ -24,7 +24,7 @@
       padding: 24px 16px 56px;
     }
     main {
-      max-width: 860px;
+      max-width: 880px;
       margin: 0 auto;
     }
     header {
@@ -91,6 +91,27 @@
       border-radius: 6px;
       font-size: 0.88em;
     }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid rgba(0, 240, 208, 0.16);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: rgba(0, 240, 208, 0.08);
+      color: var(--text);
+      font-weight: 700;
+    }
+    td { color: var(--muted); }
     footer {
       text-align: center;
       color: var(--muted);
@@ -105,7 +126,8 @@
       <h1>TestiTime — Gizlilik Politikası / Privacy Policy</h1>
       <p class="meta">
         <strong>Uygulama / App:</strong> TestiTime (<code>com.testitime.testi_time</code>)<br />
-        <strong>Son Güncelleme / Last Updated:</strong> 2 Aralık 2026 / December 2, 2026<br />
+        <strong>Geliştirici / Developer:</strong> mussirindev<br />
+        <strong>Sürüm &amp; Güncelleme / Version &amp; Updated:</strong> v1.0.1 — 6 Aralık 2026 / December 6, 2026<br />
         <strong>İletişim / Contact:</strong> <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a>
       </p>
       <nav class="nav" aria-label="Language navigation">
@@ -118,12 +140,12 @@
     <section id="tr" lang="tr">
       <h2>🇹🇷 Gizlilik Politikası (Türkçe)</h2>
       <p>
-        Bu Gizlilik Politikası, <strong>TestiTime</strong> mobil uygulamasını (<code>com.testitime.testi_time</code>) kullandığınızda verilerinizin nasıl işlendiğini ve korunduğunu açıklar.
+        Bu Gizlilik Politikası, <strong>mussirindev</strong> tarafından sunulan <strong>TestiTime</strong> test sayacı ve sınav zamanlayıcısı uygulamasını (<code>com.testitime.testi_time</code>) kullandığınızda verilerinizin nasıl işlendiğini ve korunduğunu şeffaf biçimde açıklar.
       </p>
 
-      <h3>1. Hesap ve Kişisel Bilgi Toplanmaması</h3>
+      <h3>1. Hesap ve Doğrudan Kişisel Veri Toplanmaması</h3>
       <p>
-        TestiTime herhangi bir kullanıcı hesabı, üyelik veya oturum açma gerektirmez. Geliştirici olarak adınız, e-posta adresiniz, telefon numaranız, kişi listeniz, fotoğraflarınız, kameranız veya mikrofonunuz gibi doğrudan kişisel verilere erişmez ve sunucularımızda tutmayız.
+        TestiTime herhangi bir kullanıcı hesabı, üyelik veya oturum açma gerektirmez. Geliştirici olarak adınız, e-posta adresiniz, telefon numaranız, kişi listeniz, fotoğraflarınız, kameranız, mikrofonunuz veya hassas GPS konumunuz gibi doğrudan kişisel verilere erişmez ve sunucularımızda tutmayız.
       </p>
 
       <h3>2. Yalnızca Cihaz İçi Yerel Depolama</h3>
@@ -131,30 +153,59 @@
         Uygulama ayarlarınız ve çalışma verileriniz (<code>SharedPreferences</code> aracılığıyla) yalnızca kendi cihazınızda yerel olarak saklanır ve geliştirici sunucularına aktarılmaz:
       </p>
       <ul>
-        <li>Tema (Koyu / Aydınlık) ve dil tercihleri</li>
-        <li>Ses, titreşim (haptic), uyarı eşikleri (15 / 5 / 1 dk), tam ekran ve ekranı açık tutma ayarları</li>
+        <li>Tema (Koyu / Aydınlık) ve arayüz dili tercihleri</li>
+        <li>Ses, titreşim (haptik), uyarı eşikleri (15 / 5 / 1 dk), tam ekran ve ekranı açık tutma ayarları</li>
         <li>Seçilen sınav profili veya özel süre ve aktif zamanlayıcı kurtarma zaman damgaları</li>
         <li>Tamamlanan deneme sınavı geçmişiniz</li>
       </ul>
-      <p>
-        Bu veriler yalnızca cihazınızda kalır; uygulama verilerini temizlediğinizde veya uygulamayı kaldırdığınızda kalıcı olarak silinir.
-      </p>
 
-      <h3>3. Reklamlar ve Google AdMob (UMP Onay Akışı)</h3>
+      <h3>3. Reklamlar, Google AdMob (UMP Onay Akışı) ve Veri Güvenliği Özeti</h3>
       <p>
-        TestiTime, ücretsiz sunulmasını desteklemek için <strong>Google AdMob</strong> (<code>google_mobile_ads</code>) kullanır. Sınav odağınızı korumak amacıyla aktif sınav sayacı çalışırken <strong>hiçbir reklam gösterilmez</strong>; reklamlar yalnızca sınav dışındaki ekranlarda (ana ekran alt banner'ı ve sınav bitimi sonrası geçiş reklamı) yer alabilir.
+        TestiTime, uygulamanın ücretsiz sunulmasını desteklemek amacıyla <strong>Google AdMob</strong> (<code>google_mobile_ads</code>) kullanır. Sınav odağınızı korumak için aktif sınav sayacı çalışırken <strong>hiçbir reklam gösterilmez</strong>; reklamlar yalnızca sınav dışındaki ekranlarda (ana ekran alt banner'ı ve sınav bitimi sonrası geçiş reklamı) yer alabilir. Yayıncı yetkilendirmemiz kök alan adında (<a href="https://mussirin.github.io/app-ads.txt" target="_blank" rel="noopener noreferrer">https://mussirin.github.io/app-ads.txt</a>) doğrulanmaktadır.
       </p>
       <p>
-        Google Mobile Ads SDK; reklam sunumu, ölçümleme, sıklık sınırlama ve dolandırıcılığı önleme amacıyla aşağıdaki verileri otomatik olarak işleyebilir:
+        Google Mobile Ads SDK; reklam sunumu, ölçümleme, sıklık sınırlama ve dolandırıcılığı önleme amacıyla tüm ağ trafiğini aktarım sırasında şifreleyerek (HTTPS/TLS) aşağıdaki teknik verileri otomatik işleyebilir:
       </p>
-      <ul>
-        <li>Cihaz / Reklam Kimliği (Android Advertising ID — <code>AD_ID</code>)</li>
-        <li>IP adresinden türetilen yaklaşık konum bilgisi</li>
-        <li>Cihaz ve uygulama bilgileri (model, işletim sistemi sürümü, uygulama etkileşimleri)</li>
-        <li>Reklam görüntüleme, tıklama, kilitlenme ve teşhis (crash/diagnostics) verileri</li>
-      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Veri Kategorisi (Google Play Data Safety)</th>
+              <th>İşleme Şekli</th>
+              <th>Amaç</th>
+              <th>Aktarım Güvenliği</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cihaz veya Diğer Kimlikler (<code>AD_ID</code> / Reklam Kimliği)</td>
+              <td>AdMob SDK tarafından otomatik toplanır/paylaşılır</td>
+              <td>Reklamcılık, Analiz, Dolandırıcılığı önleme</td>
+              <td>HTTPS/TLS şifreli</td>
+            </tr>
+            <tr>
+              <td>Yaklaşık Konum (IP adresinden türetilen)</td>
+              <td>AdMob SDK tarafından otomatik toplanır/paylaşılır</td>
+              <td>Reklamcılık, Analiz, Dolandırıcılığı önleme</td>
+              <td>HTTPS/TLS şifreli</td>
+            </tr>
+            <tr>
+              <td>Uygulama Etkileşimleri (Reklam görüntüleme/tıklama)</td>
+              <td>AdMob SDK tarafından otomatik toplanır/paylaşılır</td>
+              <td>Reklamcılık, Analiz, Dolandırıcılığı önleme</td>
+              <td>HTTPS/TLS şifreli</td>
+            </tr>
+            <tr>
+              <td>Kilitlenme Günlükleri ve Teşhis (Crash/Diagnostics)</td>
+              <td>AdMob SDK tarafından otomatik toplanır</td>
+              <td>Uygulama işlevselliği, Analiz, Dolandırıcılığı önleme</td>
+              <td>HTTPS/TLS şifreli</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>
-        Google'ın verileri nasıl kullandığı hakkında detaylı bilgi için:
+        Google'ın verileri nasıl işlediği hakkında detaylı bilgi için:
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> ve
         <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google İş Ortağı Siteleri ve Uygulamaları</a>.
       </p>
@@ -163,44 +214,71 @@
       </p>
 
       <h3>4. Uygulama İzinleri</h3>
-      <ul>
-        <li><code>VIBRATE</code>: Sınav uyarılarında ve bitişte titreşimli bildirim sağlamak için.</li>
-        <li><code>POST_NOTIFICATIONS</code> ve <code>SCHEDULE_EXACT_ALARM</code>: Uygulama arka plandayken veya ekran kilitliyken 15, 5, 1 dakika ve bitiş zamanlayıcı uyarılarını tam zamanında göstermek için.</li>
-        <li><code>WAKE_LOCK</code>: "Ekranı Açık Tut" ayarı etkinken sınav boyunca ekranın kapanmasını önlemek için.</li>
-        <li><code>INTERNET</code> ve <code>com.google.android.gms.permission.AD_ID</code>: Google AdMob SDK tarafından reklam ve UMP onay formu sunumu için kullanılır.</li>
-      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>İzin</th>
+              <th>Kullanım Amacı</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>VIBRATE</code></td>
+              <td>Sınav uyarılarında ve bitişte titreşimli (haptik) bildirim sağlamak için.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Uygulama arka plandayken veya ekran kilitliyken 15, 5, 1 dakika ve bitiş zamanlayıcı bildirimlerini göstermek için (isteğe bağlı sistem zamanlama mekanizmasıyla).</td>
+            </tr>
+            <tr>
+              <td><code>WAKE_LOCK</code></td>
+              <td>"Ekranı Açık Tut" ayarı etkinken sınav boyunca ekranın kendiliğinden kapanmasını önlemek için.</td>
+            </tr>
+            <tr>
+              <td><code>INTERNET</code> ve <code>com.google.android.gms.permission.AD_ID</code></td>
+              <td>Google Mobile Ads SDK ve Google UMP onay formu tarafından reklam/onay sunumu için kullanılır.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-      <h3>5. Çocukların Gizliliği</h3>
+      <h3>5. Veri Saklama Süresi ve Silme Hakları</h3>
+      <p>
+        TestiTime geliştirici tarafında hiçbir merkezi veritabanı veya kullanıcı hesabı barındırmaz. Cihazınızda saklanan tüm ayarlar ve sınav geçmişi yalnızca siz cihazınızda tuttukça saklanır; Android/iOS uygulama verilerini temizlediğinizde veya TestiTime uygulamasını kaldırdığınızda kalıcı olarak ve anında silinir. Google AdMob tarafından tutulan reklam tanımlayıcıları ise cihaz reklam ayarlarından sıfırlanabilir.
+      </p>
+
+      <h3>6. Çocukların Gizliliği</h3>
       <p>
         TestiTime <strong>13 yaş ve üzeri</strong> öğrenciler ve kullanıcılar için tasarlanmıştır. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamayız (COPPA, GDPR ve KVKK uyumlu).
       </p>
 
-      <h3>6. KVKK (6698 Sayılı Kanun) ve GDPR Hakları</h3>
+      <h3>7. Bağımsızlık Bildirimi</h3>
       <p>
-        6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve AB Genel Veri Koruma Tüzüğü (GDPR) kapsamında veri işleme, erişim, düzeltme, silme ve itiraz haklarınıza ilişkin tüm sorularınız için bizimle doğrudan iletişime geçebilirsiniz. Geliştirici tarafında kullanıcı hesabı veya merkezi veritabanı tutulmadığından yerel verilerinizi doğrudan cihazınızdan silebilirsiniz.
+        TestiTime bağımsız bir test sayacı ve çalışma zamanı yönetimi aracıdır. Uygulama içerisinde veya açıklamalarında örnek süre profilleri için adı geçen hiçbir resmi kurum veya sınav organizasyonuyla (<strong>ÖSYM, MEB, College Board, ACT, ETS, IELTS, NTA</strong> vb.) bağlantısı, ortaklığı, sponsorluğu veya resmi onayı bulunmamaktadır.
       </p>
 
-      <h3>7. Değişiklikler ve İletişim</h3>
+      <h3>8. KVKK (6698 Sayılı Kanun), GDPR ve İletişim</h3>
       <p>
-        Bu Gizlilik Politikası gerektiğinde güncellenebilir. Güncel sürüm her zaman bu sayfada yayınlanır. Sorularınız için:
-        <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a>
+        6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve AB Genel Veri Koruma Tüzüğü (GDPR) kapsamındaki haklarınıza, gizlilik politikası güncellemelerine veya her türlü sorunuza ilişkin bizimle iletişime geçebilirsiniz:<br />
+        <strong>Geliştirici:</strong> mussirindev &middot; <strong>E-posta:</strong> <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a>
       </p>
     </section>
 
     <section id="en" lang="en">
       <h2>🇬🇧 Privacy Policy (English)</h2>
       <p>
-        This Privacy Policy explains how information is handled when you use the <strong>TestiTime</strong> mobile application (<code>com.testitime.testi_time</code>).
+        This Privacy Policy explains how information is handled and protected when you use the <strong>TestiTime</strong> test timer application (<code>com.testitime.testi_time</code>), published by <strong>mussirindev</strong>.
       </p>
 
       <h3>1. No Account or Direct Personal Information</h3>
       <p>
-        TestiTime does not require user registration, accounts, or login. The developer does not collect, request, or store your name, email address, phone number, contacts, photos, camera, or microphone data.
+        TestiTime does not require user registration, accounts, or login. The developer does not collect, request, or store your name, email address, phone number, contacts, photos, camera, microphone, or precise GPS location on any developer server.
       </p>
 
       <h3>2. Local On-Device Storage Only</h3>
       <p>
-        Your app preferences and exam records are stored strictly locally on your device using platform storage (<code>SharedPreferences</code>) and are never uploaded to developer servers:
+        Your app preferences and exam records are stored strictly locally on your device via platform storage (<code>SharedPreferences</code>) and are never uploaded to developer servers:
       </p>
       <ul>
         <li>Theme (Dark / Light) and display language settings</li>
@@ -208,23 +286,52 @@
         <li>Selected exam profile or custom duration and active timer recovery timestamps</li>
         <li>Completed practice exam history</li>
       </ul>
-      <p>
-        This local data remains solely on your device and is permanently removed when you clear the app's data or uninstall TestiTime.
-      </p>
 
-      <h3>3. Advertising &amp; Google AdMob (UMP Consent)</h3>
+      <h3>3. Advertising, Google AdMob (UMP Consent) &amp; Data Safety Summary</h3>
       <p>
-        TestiTime uses <strong>Google AdMob</strong> (<code>google_mobile_ads</code>) to keep the app free. To protect your concentration, <strong>zero ads are displayed during active exams</strong>. Ads may appear only on non-exam screens (a bottom banner on the home screen and an optional interstitial when leaving the exam completion screen).
+        TestiTime uses <strong>Google AdMob</strong> (<code>google_mobile_ads</code>) to keep the app free. To protect your concentration, <strong>zero ads are displayed while an active exam timer is running</strong>. Ads may appear only on non-exam screens (a bottom banner on the home screen and an optional interstitial when leaving the exam completion screen). Our authorized seller record is published at <a href="https://mussirin.github.io/app-ads.txt" target="_blank" rel="noopener noreferrer">https://mussirin.github.io/app-ads.txt</a>.
       </p>
       <p>
-        To serve ads, measure performance, cap frequency, and prevent fraud, the Google Mobile Ads SDK may automatically collect and process:
+        To serve ads, measure performance, cap frequency, and prevent fraud, the Google Mobile Ads SDK may automatically collect and process the following technical signals encrypted in transit (HTTPS/TLS):
       </p>
-      <ul>
-        <li>Device / Advertising ID (<code>AD_ID</code>)</li>
-        <li>Approximate location derived from your IP address</li>
-        <li>Device information, OS version, and app/ad interaction events</li>
-        <li>Crash logs and performance diagnostic data related to ad delivery</li>
-      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type (Google Play Data Safety)</th>
+              <th>Handling</th>
+              <th>Purposes</th>
+              <th>Transit Security</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Device or Other IDs (Advertising ID / <code>AD_ID</code>)</td>
+              <td>Automatically collected/shared by AdMob SDK</td>
+              <td>Advertising, Analytics, Fraud prevention</td>
+              <td>Encrypted in transit (HTTPS/TLS)</td>
+            </tr>
+            <tr>
+              <td>Approximate Location (IP-derived)</td>
+              <td>Automatically collected/shared by AdMob SDK</td>
+              <td>Advertising, Analytics, Fraud prevention</td>
+              <td>Encrypted in transit (HTTPS/TLS)</td>
+            </tr>
+            <tr>
+              <td>App Activity / App Interactions</td>
+              <td>Automatically collected/shared by AdMob SDK</td>
+              <td>Advertising, Analytics, Fraud prevention</td>
+              <td>Encrypted in transit (HTTPS/TLS)</td>
+            </tr>
+            <tr>
+              <td>App Info &amp; Performance (Crash logs / Diagnostics)</td>
+              <td>Automatically collected by AdMob SDK</td>
+              <td>App functionality, Analytics, Fraud prevention</td>
+              <td>Encrypted in transit (HTTPS/TLS)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>
         Learn more about how Google handles data:
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and
@@ -235,32 +342,59 @@
       </p>
 
       <h3>4. App Permissions</h3>
-      <ul>
-        <li><code>VIBRATE</code>: Provides haptic feedback for milestone alerts and exam completion.</li>
-        <li><code>POST_NOTIFICATIONS</code> &amp; <code>SCHEDULE_EXACT_ALARM</code>: Delivers exact 15, 5, 1-minute, and completion alerts when the app is in the background or the screen is locked.</li>
-        <li><code>WAKE_LOCK</code>: Keeps the screen awake during exams when "Keep Screen On" is enabled.</li>
-        <li><code>INTERNET</code> &amp; <code>com.google.android.gms.permission.AD_ID</code>: Used by the Google Mobile Ads &amp; UMP SDKs to load consent forms and ads.</li>
-      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>VIBRATE</code></td>
+              <td>Provides haptic feedback for milestone alerts and exam completion.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Displays 15, 5, 1-minute, and completion alerts when the app is in the background or the screen is locked.</td>
+            </tr>
+            <tr>
+              <td><code>WAKE_LOCK</code></td>
+              <td>Keeps the screen awake during exams when "Keep Screen On" is enabled.</td>
+            </tr>
+            <tr>
+              <td><code>INTERNET</code> &amp; <code>com.google.android.gms.permission.AD_ID</code></td>
+              <td>Used by the Google Mobile Ads &amp; UMP SDKs to load consent forms and ads.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
-      <h3>5. Children's Privacy</h3>
+      <h3>5. Data Retention &amp; Deletion</h3>
+      <p>
+        TestiTime maintains no user accounts and operates no remote developer database. Local preferences and practice exam history stay solely on your device until you clear the app's storage or uninstall TestiTime, at which point all local data is permanently deleted.
+      </p>
+
+      <h3>6. Children's Privacy</h3>
       <p>
         TestiTime is intended for users aged <strong>13 and older</strong>. We do not knowingly collect personal data from children under 13, in compliance with COPPA, GDPR, and Turkish KVKK.
       </p>
 
-      <h3>6. Your Rights (GDPR &amp; KVKK)</h3>
+      <h3>7. Independent Tool Disclaimer</h3>
       <p>
-        Because we maintain no user accounts or remote databases of exam data, you can delete all locally stored data directly from your device at any time. For any privacy inquiries or rights requests under GDPR or KVKK (Law No. 6698), please contact us by email.
+        TestiTime is an independent test timer and study time-management utility. It has no affiliation, partnership, sponsorship, or official endorsement from <strong>ÖSYM, MEB, College Board, ACT, ETS, IELTS, NTA</strong>, or any other official examination body referenced solely as optional timing presets.
       </p>
 
-      <h3>7. Updates &amp; Contact</h3>
+      <h3>8. Your Rights (GDPR &amp; KVKK) &amp; Contact</h3>
       <p>
-        We may update this Privacy Policy from time to time. Changes become effective when posted on this page. Contact:
-        <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a>
+        We may update this Privacy Policy from time to time; updates are published on this page with the revised date. For privacy questions or rights inquiries under GDPR or KVKK (Law No. 6698), contact:<br />
+        <strong>Developer:</strong> mussirindev &middot; <strong>Email:</strong> <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a>
       </p>
     </section>
 
     <footer>
-      TestiTime &middot; com.testitime.testi_time &middot; <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a>
+      TestiTime &middot; com.testitime.testi_time &middot; mussirindev &middot; <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a>
     </footer>
   </main>
 </body>

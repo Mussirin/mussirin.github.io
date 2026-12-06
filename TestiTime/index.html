@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TestiTime — 3D Sınav ve Deneme Süresi Sayacı</title>
+  <title>TestiTime — 3D Test Sayacı ve Sınav Zamanlayıcısı</title>
   <style>
     :root {
       --bg: #040a14;
@@ -28,7 +28,7 @@
       line-height: 1.6;
     }
     .card {
-      max-width: 640px;
+      max-width: 660px;
       width: 100%;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -48,13 +48,28 @@
       margin-bottom: 16px;
     }
     h1 {
-      margin: 0 0 10px;
+      margin: 0 0 8px;
       font-size: 2.1rem;
       color: #ffffff;
     }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--accent-blue);
+    }
     p {
       color: var(--muted);
-      margin: 0 0 22px;
+      margin: 0 0 18px;
+    }
+    .disclaimer {
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 22px;
     }
     .actions {
       display: flex;
@@ -94,17 +109,21 @@
 </head>
 <body>
   <main class="card">
-    <span class="badge">Sınavın. Senin Zamanın.</span>
+    <span class="badge">3D Test Sayacı &middot; Sınavın. Senin Zamanın.</span>
     <h1>TestiTime</h1>
+    <h2>Test Sayacı ve 3D Kum Saatli Sınav Zamanlayıcısı (v1.0.1)</h2>
     <p>
-      3D kum saati fiziği, son 15 / 5 / 1 dakika akıllı sınav uyarıları, dokunma kilidi ve sınav anında sıfır reklam ile odaklanmış deneme sınavı sayacı.
+      3D test sayacı, son 15 / 5 / 1 dakika akıllı uyarılar, yanlışlıkla dokunma kilidi, yerel süre profilleri (TYT, AYT, YDS, KPSS ve uluslararası sınavlar) ve sınav anında sıfır reklam ile odaklanmış deneme deneyimi.
+    </p>
+    <p class="disclaimer">
+      TestiTime bağımsız bir test sayacı aracıdır; ÖSYM, MEB, College Board, ACT, ETS veya herhangi bir resmi sınav kurumuyla bağlantılı değildir.
     </p>
     <div class="actions">
       <a class="btn" href="privacy-policy.html">Gizlilik Politikası / Privacy Policy</a>
-      <a class="secondary" href="/app-ads.txt">app-ads.txt</a>
+      <a class="secondary" href="https://mussirin.github.io/app-ads.txt">app-ads.txt</a>
     </div>
     <p class="meta">
-      Paket Kimliği: <code>com.testitime.testi_time</code><br />
+      Geliştirici / Developer: <strong>mussirindev</strong> &middot; Paket Kimliği: <code>com.testitime.testi_time</code><br />
       Destek &amp; İletişim: <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a>
     </p>
   </main>
