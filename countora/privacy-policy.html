@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COUNTORA — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for COUNTORA (com.countora.countora) covering local-first storage, device permissions, Google AdMob, UMP consent, and Google Play Billing." />
+  <meta name="theme-color" content="#0B0D14" />
+  <style>
+    :root {
+      --bg: #0B0D14;
+      --card: #171B28;
+      --border: #262C3D;
+      --gold: #E8C477;
+      --text: #FFFFFF;
+      --muted: #A7A9B5;
+      --subtle: #788096;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--gold); font-weight: 800; letter-spacing: 0.12em; }
+    .lang-btn {
+      background: var(--card); color: var(--gold); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 13px;
+    }
+    h1 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); color: var(--gold); margin-bottom: 8px; }
+    .meta { color: var(--subtle); font-size: 0.9rem; margin-bottom: 24px; }
+    .section {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 22px; margin-bottom: 16px;
+    }
+    h2 { font-size: 1.12rem; color: var(--gold); margin-bottom: 10px; }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    ul { padding-left: 20px; margin-top: 8px; }
+    li + li { margin-top: 6px; }
+    a { color: var(--gold); }
+    footer {
+      margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border);
+      color: var(--subtle); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    [data-lang="tr"] { display: none; }
+    body.tr [data-lang="en"] { display: none; }
+    body.tr [data-lang="tr"] { display: block; }
+    body.tr span[data-lang="tr"], body.tr a[data-lang="tr"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./">COUNTORA</a>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <a style="text-decoration:none; font-size:14px;" href="./">
+          <span data-lang="en">Home</span><span data-lang="tr">Ana Sayfa</span>
+        </a>
+        <button class="lang-btn" id="langToggle" type="button">TR / EN</button>
+      </div>
+    </header>
+
+    <h1>
+      <span data-lang="en">Privacy Policy — COUNTORA</span>
+      <span data-lang="tr">Gizlilik Politikası — COUNTORA</span>
+    </h1>
+    <p class="meta">
+      <span data-lang="en">Package: <code>com.countora.countora</code> &nbsp;·&nbsp; Last Updated: December 7, 2026 &nbsp;·&nbsp; Controller: Mustafa Şirin (Countora)</span>
+      <span data-lang="tr">Paket: <code>com.countora.countora</code> &nbsp;·&nbsp; Son Güncelleme: 7 Aralık 2026 &nbsp;·&nbsp; Veri Sorumlusu: Mustafa Şirin (Countora)</span>
+    </p>
+
+    <section class="section">
+      <h2><span data-lang="en">1. Overview &amp; Local-First Storage</span><span data-lang="tr">1. Genel Bakış ve Cihaz İçi Veri Depolama</span></h2>
+      <div data-lang="en">
+        <p>Countora is built on a local-first architecture. All countdown events, birthdays, preparation checklists, event notes, preferences, and custom background photos that you create are stored exclusively in local storage on your device (Hive CE database &amp; app documents folder).</p>
+        <ul>
+          <li>Countora does <strong>not</strong> require user registration, login, or cloud accounts.</li>
+          <li>Countora operates <strong>no</strong> proprietary backend servers and never uploads your personal countdowns, notes, or photos.</li>
+          <li>Android cloud auto-backup is explicitly disabled (<code>android:allowBackup="false"</code>) so local database entries stay strictly on your device.</li>
+        </ul>
+      </div>
+      <div data-lang="tr">
+        <p>Countora, yerel öncelikli (local-first) bir mimariyle tasarlanmıştır. Oluşturduğunuz tüm geri sayımlar, doğum günleri, hazırlık listeleri, etkinlik notları, uygulama tercihleri ve seçtiğiniz özel arka plan fotoğrafları yalnızca kendi cihazınızda saklanır (Hive CE veritabanı ve uygulama belgeler dizini).</p>
+        <ul>
+          <li>Countora herhangi bir üyelik, hesap açma veya bulut oturumu gerektirmez.</li>
+          <li>Countora kendi harici sunucularını işletmez; kişisel etkinliklerinizi, notlarınızı veya fotoğraflarınızı hiçbir sunucuya yüklemez.</li>
+          <li>Android bulut yedeklemesi devre dışıdır (<code>android:allowBackup="false"</code>); yerel veritabanınız yalnızca cihazınızda tutulur.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">2. Device Permissions</span><span data-lang="tr">2. Cihaz İzinleri</span></h2>
+      <div data-lang="en">
+        <ul>
+          <li><strong>Photos / Media Library:</strong> Accessed strictly when you choose a custom background photo for an event. Selected images are copied locally inside the app's private storage.</li>
+          <li><strong>Notifications &amp; Exact Alarms:</strong> Used strictly to schedule offline local reminders before and at your countdown target date/time.</li>
+          <li><strong>Network Access &amp; Advertising ID:</strong> Used exclusively by Google Mobile Ads (AdMob) and Google Play Billing SDKs as detailed below.</li>
+        </ul>
+      </div>
+      <div data-lang="tr">
+        <ul>
+          <li><strong>Fotoğraflar / Medya Kitaplığı:</strong> Yalnızca bir etkinlik için özel arka plan fotoğrafı seçtiğinizde erişilir; görseller cihaz içindeki özel uygulama alanına kopyalanır.</li>
+          <li><strong>Bildirimler ve Zamanlanmış Alarmlar:</strong> Yalnızca geri sayımlarınız için cihaz içi yerel hatırlatıcılar kurmak amacıyla kullanılır.</li>
+          <li><strong>İnternet Erişimi ve Reklam Kimliği:</strong> Yalnızca aşağıda açıklanan Google Mobile Ads (AdMob) ve Google Play Faturalandırma SDK'ları tarafından kullanılır.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">3. Advertising (Google AdMob) &amp; Consent (UMP)</span><span data-lang="tr">3. Reklamlar (Google AdMob) ve İzin Yönetimi (UMP)</span></h2>
+      <div data-lang="en">
+        <p>The free version of Countora displays a non-intrusive bottom banner on the main list and offers optional user-initiated rewarded ads to unlock premium themes (no forced full-screen interstitial pop-ups).</p>
+        <ul>
+          <li><strong>Third-Party SDK Telemetry:</strong> When ads are active, Google Mobile Ads SDK may collect and share limited technical signals with Google LLC and its partners, including Device/Advertising ID, coarse IP-derived location, ad interaction telemetry (impressions/taps), and crash/performance diagnostics for ad delivery, frequency capping, and fraud prevention.</li>
+          <li><strong>Consent Management:</strong> Where required (including the EEA, UK, and Switzerland), Countora presents Google's User Messaging Platform (UMP) consent dialog before loading ads. You can review or withdraw consent anytime under <em>Settings → Ad Privacy Preferences</em>.</li>
+          <li><strong>Permanent Ad Removal:</strong> Upgrading to Countora Pro via the one-time purchase skips AdMob initialization completely on subsequent launches.</li>
+          <li>Learn how Google uses data: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> &amp; <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from partner apps</a>.</li>
+        </ul>
+      </div>
+      <div data-lang="tr">
+        <p>Countora'nın ücretsiz sürümünde yalnızca ana listede ince bir alt banner reklamı ve premium temaları açmak için kullanıcı tarafından başlatılan isteğe bağlı ödüllü reklamlar bulunur (zorunlu tam ekran geçiş reklamı yoktur).</p>
+        <ul>
+          <li><strong>Üçüncü Taraf SDK Verileri:</strong> Reklamlar etkinken Google Mobile Ads SDK, reklam sunumu, sıklık sınırı ve dolandırıcılığı önleme amacıyla Cihaz/Reklam Kimliği, IP tabanlı yaklaşık konum, reklam etkileşimleri (görüntüleme/tıklama) ve temel tanılama verilerini Google LLC ile işleyebilir ve paylaşabilir.</li>
+          <li><strong>Rıza Yönetimi (UMP):</strong> Yasal olarak gereken bölgelerde (AEA, Birleşik Krallık, İsviçre dahil) reklam yüklenmeden önce Google UMP rıza formu gösterilir. Tercihlerinizi istediğiniz zaman <em>Ayarlar → Reklam Gizlilik Tercihleri</em> menüsünden güncelleyebilirsiniz.</li>
+          <li><strong>Kalıcı Reklam Kaldırma:</strong> Tek seferlik Countora Pro satın alımı yapıldığında sonraki açılışlarda AdMob SDK başlatılmaz.</li>
+          <li>Google veri işleme politikaları: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google İş Ortağı Uygulamaları</a>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">4. In-App Purchases (Google Play Billing)</span><span data-lang="tr">4. Uygulama İçi Satın Almalar (Google Play Billing)</span></h2>
+      <div data-lang="en">
+        <p>Countora offers an optional one-time non-consumable purchase (<code>countora_remove_ads_pro</code>) to remove ads and unlock all themes permanently. All payment processing and purchase restoration are handled directly by Google Play Billing. Countora never sees or stores your credit card or payment credentials.</p>
+      </div>
+      <div data-lang="tr">
+        <p>Countora, reklamları kaldırmak ve tüm temaları kalıcı olarak açmak için isteğe bağlı tek seferlik bir satın alma (<code>countora_remove_ads_pro</code>) sunar. Tüm ödeme ve geri yükleme işlemleri doğrudan Google Play Faturalandırma altyapısı üzerinden yürütülür; Countora kart veya ödeme bilgilerinizi görmez ya da saklamaz.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">5. Children's Privacy</span><span data-lang="tr">5. Çocukların Gizliliği</span></h2>
+      <div data-lang="en">
+        <p>Countora is a general-audience productivity utility and is not directed at children under 13 (or the applicable digital consent age in your jurisdiction). We do not knowingly collect personal information from children.</p>
+      </div>
+      <div data-lang="tr">
+        <p>Countora genel izleyici kitlesine yönelik bir üretkenlik uygulamasıdır ve 13 yaşın (veya ülkenizdeki ilgili dijital rıza yaşının) altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplanmaz.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">6. Your Rights, Data Control &amp; Contact</span><span data-lang="tr">6. Haklarınız, Veri Kontrolü ve İletişim</span></h2>
+      <div data-lang="en">
+        <p>You can edit or delete any event, checklist, note, or photo directly within Countora, or erase all local app data immediately by clearing app storage or uninstalling the application. You may also reset or delete your Android Advertising ID in your device settings.</p>
+        <p style="margin-top:10px;">For GDPR, KVKK, CCPA, or general privacy inquiries, contact: <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a></p>
+      </div>
+      <div data-lang="tr">
+        <p>Uygulama içerisinden herhangi bir etkinliği, listeyi, notu veya fotoğrafı dilediğiniz zaman düzenleyebilir ya da silebilir; uygulama verilerini temizleyerek veya uygulamayı kaldırarak tüm yerel verileri anında silebilirsiniz. Ayrıca Android cihaz ayarlarından Reklam Kimliğinizi sıfırlayabilir veya silebilirsiniz.</p>
+        <p style="margin-top:10px;">KVKK, GDPR veya gizlilikle ilgili tüm talepleriniz için iletişim: <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 COUNTORA — Mustafa Şirin</span>
+      <a href="./"><span data-lang="en">Back to Countora Home</span><span data-lang="tr">Countora Ana Sayfasına Dön</span></a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('langToggle');
+      const prefersTr = (navigator.language || '').toLowerCase().startsWith('tr');
+      if (prefersTr) document.body.classList.add('tr');
+      btn.addEventListener('click', function () {
+        document.body.classList.toggle('tr');
+      });
+    })();
+  </script>
+</body>
+</html>
