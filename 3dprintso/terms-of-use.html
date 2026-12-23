@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3DPrintSo — Terms of Use</title>
+  <meta name="description" content="Terms of Use for 3DPrintSo (com.mussirindev.print3dso) by MussirinDev." />
+  <meta name="theme-color" content="#071426" />
+  <style>
+    :root {
+      --bg: #071426;
+      --card: #12243B;
+      --border: #1F3654;
+      --cyan: #00C8E8;
+      --teal: #16D6B2;
+      --text: #F5F8FC;
+      --muted: #9BAEC4;
+      --subtle: #6F849C;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    .brand { text-decoration: none; color: var(--text); font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+    .brand span { color: var(--cyan); }
+    .lang-btn {
+      background: var(--card); color: var(--cyan); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 700; font-size: 13px;
+    }
+    h1 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); color: var(--cyan); margin-bottom: 8px; }
+    .meta { color: var(--subtle); font-size: 0.9rem; margin-bottom: 24px; }
+    .section {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px; margin-bottom: 16px;
+    }
+    h2 { font-size: 1.12rem; color: var(--teal); margin-bottom: 10px; }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    ul { padding-left: 20px; margin-top: 8px; }
+    li + li { margin-top: 6px; }
+    a { color: var(--cyan); }
+    footer {
+      margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border);
+      color: var(--subtle); font-size: 13px; display: flex; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px;
+    }
+    [data-lang="tr"] { display: none; }
+    body.tr [data-lang="en"] { display: none; }
+    body.tr [data-lang="tr"] { display: block; }
+    body.tr span[data-lang="tr"], body.tr a[data-lang="tr"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./">3DPrint<span>So</span></a>
+      <div style="display:flex; gap:12px; align-items:center;">
+        <a style="text-decoration:none; font-size:14px;" href="./"><span data-lang="en">Home</span><span data-lang="tr">Ana Sayfa</span></a>
+        <a style="text-decoration:none; font-size:14px;" href="./privacy-policy.html"><span data-lang="en">Privacy</span><span data-lang="tr">Gizlilik</span></a>
+        <button class="lang-btn" id="langToggle" type="button">TR / EN</button>
+      </div>
+    </header>
+
+    <h1>
+      <span data-lang="en">Terms of Use — 3DPrintSo</span>
+      <span data-lang="tr">Kullanım Koşulları — 3DPrintSo</span>
+    </h1>
+    <p class="meta">
+      <span data-lang="en">Package: <code>com.mussirindev.print3dso</code> &nbsp;·&nbsp; Last Updated: December 23, 2026 &nbsp;·&nbsp; Developer: Mustafa Şirin (MussirinDev)</span>
+      <span data-lang="tr">Paket: <code>com.mussirindev.print3dso</code> &nbsp;·&nbsp; Son Güncelleme: 23 Aralık 2026 &nbsp;·&nbsp; Geliştirici: Mustafa Şirin (MussirinDev)</span>
+    </p>
+
+    <section class="section">
+      <h2><span data-lang="en">1. Scope &amp; Decision Support</span><span data-lang="tr">1. Kapsam ve Karar Desteği</span></h2>
+      <div data-lang="en">
+        <p>3DPrintSo provides 3D printing cost estimation, filament inventory tracking, project/order management, and PDF quotation tools for informational and workshop management purposes. Users are responsible for verifying electricity tariffs, material costs, labor rates, depreciation assumptions, selling prices, and commercial terms.</p>
+      </div>
+      <div data-lang="tr">
+        <p>3DPrintSo; 3D baskı maliyet tahmini, filament envanter takibi, proje/sipariş yönetimi ve PDF teklif araçlarını bilgilendirme ve atölye karar desteği amacıyla sunar. Elektrik tarifelerini, malzeme fiyatlarını, işçilik ücretlerini, amortisman varsayımlarını ve satış fiyatlarını doğrulamak kullanıcının sorumluluğundadır.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">2. Tax Disclaimer</span><span data-lang="tr">2. Vergi Sorumluluk Reddi</span></h2>
+      <div data-lang="en">
+        <p>Any tax label or percentage displayed in generated PDF quotations is strictly a user-entered estimate. 3DPrintSo does not calculate statutory taxes or provide legal, accounting, or tax-compliance advice in any jurisdiction.</p>
+      </div>
+      <div data-lang="tr">
+        <p>Oluşturulan PDF tekliflerdeki her türlü vergi etiketi veya oranı yalnızca kullanıcı tarafından girilen tahmindir. 3DPrintSo yasal vergi hesaplaması yapmaz ve hiçbir ülkede hukuki, muhasebe veya vergi uyumu tavsiyesi vermez.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">3. Free Tier, Subscriptions &amp; Lifetime Policy</span><span data-lang="tr">3. Ücretsiz Plan, Abonelikler ve Ömür Boyu Politika</span></h2>
+      <div data-lang="en">
+        <ul>
+          <li><strong>Free Tier:</strong> Manual cost calculator, up to 2 printer profiles, 5 filament spools, and 10 saved projects (centrally configurable in future releases).</li>
+          <li><strong>Pro Monthly / Yearly:</strong> Auto-renewing Google Play subscriptions that unlock unlimited records, on-device G-code/3MF import, customers, orders, PDF quotations, reports, CSV export, and remove ads. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period via <em>Google Play → Subscriptions</em>.</li>
+          <li><strong>Lifetime:</strong> One-time purchase granting permanent Pro access for the purchased app version and future compatible updates under MussirinDev's lifetime entitlement policy. Does not promise unlimited future paid third-party cloud infrastructure.</li>
+        </ul>
+      </div>
+      <div data-lang="tr">
+        <ul>
+          <li><strong>Ücretsiz Plan:</strong> Manuel maliyet hesaplayıcı, 2 yazıcı profili, 5 filament makarası ve 10 kayıtlı proje (gelecek sürümlerde merkezi olarak güncellenebilir).</li>
+          <li><strong>Pro Aylık / Yıllık:</strong> Sınırsız kayıt, cihaz içi G-code/3MF içe aktarma, müşteriler, siparişler, PDF teklifler, raporlar, CSV dışa aktarma ve reklamsız kullanım sağlar. Mevcut dönem bitmeden en az 24 saat önce <em>Google Play → Abonelikler</em> bölümünden iptal edilmediği sürece otomatik yenilenir.</li>
+          <li><strong>Ömür Boyu:</strong> Tek seferlik satın alma ile satın alınan uygulama sürümü ve MussirinDev'in ömür boyu lisans politikası kapsamındaki uyumlu güncellemeler için kalıcı Pro erişimi sağlar; gelecekteki ücretli üçüncü taraf bulut hizmetlerini vaat etmez.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">4. Imported Files</span><span data-lang="tr">4. İçe Aktarılan Dosyalar</span></h2>
+      <div data-lang="en">
+        <p>Users must only import files they are authorized to inspect. Imported G-code and 3MF files are treated as untrusted data and embedded commands are never executed.</p>
+      </div>
+      <div data-lang="tr">
+        <p>Kullanıcılar yalnızca inceleme yetkisine sahip oldukları dosyaları içe aktarmalıdır. İçe aktarılan G-code ve 3MF dosyaları güvenilmeyen veri olarak işlenir ve içerdikleri komutlar çalıştırılmaz.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">5. Intellectual Property &amp; Third-Party Trademarks</span><span data-lang="tr">5. Fikri Mülkiyet ve Üçüncü Taraf Markalar</span></h2>
+      <div data-lang="en">
+        <p>The 3DPrintSo name, vector logo, graphics, code, and documentation belong to MussirinDev (Mustafa Şirin). Third-party slicer and software names (such as Bambu Studio, OrcaSlicer, PrusaSlicer, and Cura) are trademarks of their respective owners and are used solely to indicate file format compatibility. 3DPrintSo is an independent product and is not affiliated with or endorsed by them.</p>
+      </div>
+      <div data-lang="tr">
+        <p>3DPrintSo adı, vektör logosu, görselleri, kodu ve dokümantasyonu MussirinDev'e (Mustafa Şirin) aittir. Üçüncü taraf dilimleyici ve yazılım adları (Bambu Studio, OrcaSlicer, PrusaSlicer ve Cura gibi) ilgili sahiplerinin ticari markalarıdır ve yalnızca dosya biçimi uyumluluğunu belirtmek için kullanılır. 3DPrintSo bağımsız bir üründür ve bu markalarla bağlantılı değildir veya onaylanmamıştır.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span data-lang="en">6. Limitation of Liability &amp; Contact</span><span data-lang="tr">6. Sorumluluk Sınırı ve İletişim</span></h2>
+      <div data-lang="en">
+        <p>3DPrintSo is provided "as is" without warranties of any kind to the maximum extent permitted by law. For questions or legal inquiries: <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a></p>
+      </div>
+      <div data-lang="tr">
+        <p>3DPrintSo, yasaların izin verdiği azami ölçüde herhangi bir garanti verilmeksizin "olduğu gibi" sunulur. Sorular ve yasal talepler için iletişim: <a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 3DPrintSo — Mustafa Şirin (MussirinDev)</span>
+      <a href="./"><span data-lang="en">Back to 3DPrintSo Home</span><span data-lang="tr">3DPrintSo Ana Sayfasına Dön</span></a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('langToggle');
+      const prefersTr = (navigator.language || '').toLowerCase().startsWith('tr');
+      if (prefersTr) document.body.classList.add('tr');
+      btn.addEventListener('click', function () {
+        document.body.classList.toggle('tr');
+      });
+    })();
+  </script>
+</body>
+</html>

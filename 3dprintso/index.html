@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3DPrintSo — Print Smarter. Know Your Costs.</title>
+  <meta name="description" content="3DPrintSo is an offline-first 3D printing cost calculator, filament inventory tracker, and workshop manager in 20 languages by MussirinDev." />
+  <meta name="theme-color" content="#071426" />
+  <style>
+    :root {
+      --bg: #071426;
+      --bg-alt: #0D1B2F;
+      --card: #12243B;
+      --border: #1F3654;
+      --blue: #1677FF;
+      --cyan: #00C8E8;
+      --teal: #16D6B2;
+      --text: #F5F8FC;
+      --muted: #9BAEC4;
+      --subtle: #6F849C;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 12% 10%, rgba(22,119,255,0.16), transparent 40%),
+                  radial-gradient(circle at 88% 18%, rgba(22,214,178,0.12), transparent 36%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container { max-width: 940px; margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding-bottom: 22px; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .brand-icon {
+      width: 40px; height: 40px; border-radius: 12px; background: var(--bg-alt);
+      border: 1px solid rgba(0,200,232,0.4); display: grid; place-items: center;
+    }
+    .brand-name { font-weight: 800; font-size: 19px; letter-spacing: -0.02em; }
+    .brand-name span { color: var(--cyan); }
+    .nav-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .nav-link { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .nav-link:hover { color: var(--cyan); }
+    .lang-btn {
+      background: var(--card); color: var(--cyan); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 700; font-size: 13px;
+    }
+    .lang-btn:hover { border-color: var(--cyan); }
+    .hero { text-align: center; padding: 56px 12px 36px; }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(0,200,232,0.1); border: 1px solid rgba(0,200,232,0.35);
+      color: var(--teal); font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2.1rem, 4.6vw, 3.1rem); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 14px; }
+    .gradient-text {
+      background: linear-gradient(90deg, var(--blue), var(--cyan), var(--teal));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p { color: var(--muted); max-width: 650px; margin: 0 auto 28px; font-size: 1.06rem; }
+    .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px;
+      border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 14px;
+    }
+    .btn-primary {
+      background: linear-gradient(90deg, var(--blue), var(--cyan), var(--teal));
+      color: var(--bg);
+    }
+    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { border-color: var(--cyan); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px; margin-top: 28px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 22px;
+    }
+    .card h3 { color: var(--cyan); font-size: 1.05rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .disclaimer {
+      margin-top: 28px; background: var(--bg-alt); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; color: var(--subtle); font-size: 0.88rem;
+    }
+    footer {
+      margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--border);
+      color: var(--subtle); font-size: 13px; display: flex; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px;
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+    [data-lang="tr"] { display: none; }
+    body.tr [data-lang="en"] { display: none; }
+    body.tr [data-lang="tr"] { display: block; }
+    body.tr span[data-lang="tr"], body.tr a[data-lang="tr"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 256 256" width="28" height="28">
+            <path d="M52 184 L112 152 L182 184 L122 216 Z" fill="#1677FF"/>
+            <path d="M52 165 L112 133 L182 165 L122 197 Z" fill="#00A8E8"/>
+            <path d="M52 146 L112 114 L182 146 L122 178 Z" fill="#16D6B2"/>
+            <ellipse cx="180" cy="84" rx="22" ry="40" transform="rotate(-14 180 84)" fill="none" stroke="#00C8E8" stroke-width="14"/>
+          </svg>
+        </span>
+        <span class="brand-name">3DPrint<span>So</span></span>
+      </a>
+      <nav class="nav-actions">
+        <a class="nav-link" href="./privacy-policy.html"><span data-lang="en">Privacy</span><span data-lang="tr">Gizlilik</span></a>
+        <a class="nav-link" href="./terms-of-use.html"><span data-lang="en">Terms</span><span data-lang="tr">Koşullar</span></a>
+        <button class="lang-btn" id="langToggle" type="button">TR / EN</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="pill">MussirinDev · Android · Offline-First</div>
+        <h1>
+          <span data-lang="en">Print Smarter. <span class="gradient-text">Know Your Costs.</span></span>
+          <span data-lang="tr">Daha Akıllı Bas. <span class="gradient-text">Maliyetini Bil.</span></span>
+        </h1>
+        <p>
+          <span data-lang="en">Accurate 3D printing cost calculator, filament inventory tracker, on-device G-code &amp; 3MF import, PDF quotations, and workshop order management — in 20 languages, with no account required.</span>
+          <span data-lang="tr">Hassas 3D baskı maliyet hesaplayıcı, filament envanteri, cihaz içi G-code &amp; 3MF içe aktarma, PDF teklif ve atölye sipariş yönetimi — hesap gerektirmeden 20 dilde.</span>
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./privacy-policy.html">
+            <span data-lang="en">Privacy Policy</span><span data-lang="tr">Gizlilik Politikası</span>
+          </a>
+          <a class="btn btn-secondary" href="./terms-of-use.html">
+            <span data-lang="en">Terms of Use</span><span data-lang="tr">Kullanım Koşulları</span>
+          </a>
+          <a class="btn btn-secondary" href="mailto:mustafasirin42@gmail.com">
+            <span data-lang="en">Support</span><span data-lang="tr">Destek</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h3><span data-lang="en">Transparent Cost Engine</span><span data-lang="tr">Şeffaf Maliyet Motoru</span></h3>
+          <p>
+            <span data-lang="en">Material, electricity (your tariff), labor, double-count-safe waste, depreciation, maintenance, packaging, and markup vs. target margin pricing.</span>
+            <span data-lang="tr">Malzeme, elektrik (kendi tarifeniz), işçilik, çift sayım korumalı fire, amortisman, bakım, paketleme ve markup / kâr marjı ayrımı.</span>
+          </p>
+        </article>
+        <article class="card">
+          <h3><span data-lang="en">Inventory &amp; Projects</span><span data-lang="tr">Envanter ve Projeler</span></h3>
+          <p>
+            <span data-lang="en">Multiple printers, filament spools, low-stock alerts, estimated vs. actual tracking, and idempotent one-time stock deduction.</span>
+            <span data-lang="tr">Çoklu yazıcı, filament makaraları, düşük stok uyarıları, tahmini / gerçekleşen karşılaştırması ve çift düşüm korumalı stok yönetimi.</span>
+          </p>
+        </article>
+        <article class="card">
+          <h3><span data-lang="en">Privacy-First &amp; Offline</span><span data-lang="tr">Gizlilik Odaklı ve Çevrimdışı</span></h3>
+          <p>
+            <span data-lang="en">All workshop records stay on your device (Hive CE, cloud auto-backup disabled). G-code &amp; 3MF files are parsed locally and never uploaded.</span>
+            <span data-lang="tr">Tüm atölye kayıtları cihazınızda kalır (Hive CE, otomatik bulut yedeği kapalı). G-code ve 3MF dosyaları yüklenmeden cihaz içinde işlenir.</span>
+          </p>
+        </article>
+      </section>
+
+      <div class="disclaimer">
+        <span data-lang="en">Third-party slicer and software names (such as Bambu Studio, OrcaSlicer, PrusaSlicer, and Cura) are trademarks of their respective owners and are referenced solely for file format compatibility. 3DPrintSo is an independent product by MussirinDev and is not affiliated with or endorsed by them.</span>
+        <span data-lang="tr">Üçüncü taraf dilimleyici ve yazılım adları (Bambu Studio, OrcaSlicer, PrusaSlicer ve Cura gibi) ilgili sahiplerinin ticari markalarıdır ve yalnızca dosya biçimi uyumluluğunu belirtmek için kullanılır. 3DPrintSo, MussirinDev tarafından geliştirilen bağımsız bir üründür; bu markalarla bağlantılı değildir veya onaylanmamıştır.</span>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2026 3DPrintSo — Mustafa Şirin (MussirinDev)</span>
+      <span><a href="mailto:mustafasirin42@gmail.com">mustafasirin42@gmail.com</a></span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('langToggle');
+      const prefersTr = (navigator.language || '').toLowerCase().startsWith('tr');
+      if (prefersTr) document.body.classList.add('tr');
+      btn.addEventListener('click', function () {
+        document.body.classList.toggle('tr');
+      });
+    })();
+  </script>
+</body>
+</html>
